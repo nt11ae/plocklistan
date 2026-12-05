@@ -8,7 +8,7 @@ Plocklistan samlar inte in några personuppgifter. Det finns inget konto, ingen 
 
 - **Dina listor, butiker och förslagshistorik** sparas endast lokalt på din enhet.
 
-- **Produktsökning och streckkodsskanning:** när funktionen är påslagen skickas söktexten, streckkoden eller (när du öppnar information om en vara) varans namn till Open Food Facts (openfoodfacts.org) för att hämta produktinformation. Inga uppgifter om dig skickas med. Open Food Facts behandlar förfrågan enligt sina egna villkor: https://world.openfoodfacts.org/terms-of-use. Funktionen kan stängas av under Inställningar.
+- **Produktsökning och streckkodsskanning:** när funktionen är påslagen skickas söktexten, streckkoden eller (när du öppnar information om en vara) varans namn till Open Food Facts (openfoodfacts.org) och dess systerdatabaser Open Beauty Facts, Open Products Facts och Open Pet Food Facts för att hämta produktinformation. Inga uppgifter om dig skickas med. De behandlar förfrågan enligt sina egna villkor: https://world.openfoodfacts.org/terms-of-use. Funktionen kan stängas av under Inställningar.
 
 - **Utökade förslag:** om du slår på dem laddas Livsmedelsverkets livsmedelslista ner till enheten. Inga uppgifter om dig skickas.
 
@@ -26,7 +26,7 @@ Plocklistan does not collect any personal data. There is no account, no ads and 
 
 - **Your lists, stores and suggestion history** are stored only on your device.
 
-- **Product search and barcode scanning:** when enabled, the search text, barcode or (when you open information about an item) the item name is sent to Open Food Facts (openfoodfacts.org) to fetch product information. No information about you is included. Open Food Facts handles requests under its own terms: https://world.openfoodfacts.org/terms-of-use. You can turn this off in Settings.
+- **Product search and barcode scanning:** when enabled, the search text, barcode or (when you open information about an item) the item name is sent to Open Food Facts (openfoodfacts.org) and its sister databases Open Beauty Facts, Open Products Facts and Open Pet Food Facts to fetch product information. No information about you is included. They handle requests under their own terms: https://world.openfoodfacts.org/terms-of-use. You can turn this off in Settings.
 
 - **Extended suggestions:** if enabled, the Swedish Food Agency's food list is downloaded to the device. No information about you is sent.
 
